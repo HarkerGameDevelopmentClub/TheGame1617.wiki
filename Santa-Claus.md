@@ -3,4 +3,4 @@ If caught by small children, Santa will have to deposit presents and smile. Othe
 
 Oh, and he's a sorcerer.
 
-* Praveen: I would recommend not make it supernatural. Have instead the ability to throw coal or ride the reindeer sleigh as invincible.
+I would recommend not make it supernatural. Have instead the ability to throw coal or ride the reindeer sleigh as invincible.
