@@ -1,7 +1,3 @@
-We are currently considering a multiplayer dungeon crawling RPG. Possibly turn based, with Quick Time Events (QTE) determining the success of a skill or a defense.
+Welcome to the Wiki! The tabs have information for the various teams and other information.
 
-Theme ideas: Victorian era but no steampunk (instead focus on magic / transforming into animal familiar)
-
-Focus the RPG on floors (like a dungeon crawler) descending from the top of a tall building into the underworld?
-
-The alternative is to create a game where you play as Santa claus stealing presents from houses and coal from factories (kindof joking)
+Our current plans for the game will be decided after ideas are submitted and voted on this week. Send us an email if you have any ideas for the game. Be sure to mention both a theme (e.g. Ancient Egypt) for art and music, and game mechanics (e.g. run and jump game where you raid pyramids and defeat mummies).
