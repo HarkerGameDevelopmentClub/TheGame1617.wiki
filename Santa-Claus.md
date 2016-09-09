@@ -1,6 +1,1 @@
-Santa Claus will be evil and have laser eyes but at the mercy of small children
-If caught by small children, Santa will have to deposit presents and smile. Otherwise, he gets $$$$$$ and shekels to upgrade his evil laser eyes.
-
-Oh, and he's a sorcerer.
-
-I would recommend not make it supernatural. Have instead the ability to throw coal or ride the reindeer sleigh as invincible.
+A fringe idea to make a game where you are Santa Claus trying to raid houses and steal presents / coal.
