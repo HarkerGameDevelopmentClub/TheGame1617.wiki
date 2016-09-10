@@ -8,7 +8,7 @@ This means omit a lot of what would be required in APCS, like @param newValue fo
 
 But other things, such as in-line comments, that *weren't* strictly required (well I didn't write them anyway) can be very important, especially if you write code that (a) relies on subtle side effects of how it's written or (b) uses a fairly hard to understand algorithm.
 
-Speaking of which, (a) should probably be avoided. Magic with ternary operator / ++ and whatnot, and "fancy" code in general, is all well and good in a solo project, but here it will make it harder for anyone else to edit your code without breaking anything.
+Speaking of which, (a) should probably be avoided. Magic with ternary operator / ++ and whatnot, and "fancy" code in general, is one thing in a solo project, but here it will make it harder for anyone else to edit your code without breaking anything.
 
 ###Design
 
