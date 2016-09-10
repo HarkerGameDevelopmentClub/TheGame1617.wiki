@@ -1,4 +1,6 @@
-This guide will inform you on the proper style to use when contributing to the game, specifically for code.
+This guide does not (should not?) focus on the minutia of code style e.g. brace style, tabs vs spaces and all that.
+
+Rather, its focus is on following the principles of (a) making your code easy for other people (who didn't write it and will often be trying to understand it as they edit it) to comprehend and edit without breaking it and (b) preventing commit conflicts (which waste some time as you have to go through all of the conflicted files and manually resolve them).
 
 ###Commenting
 
