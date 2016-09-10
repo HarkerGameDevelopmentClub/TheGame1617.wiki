@@ -1,1 +1,0 @@
-A fringe idea to make a game where you are Santa Claus trying to raid houses and steal presents / coal.
