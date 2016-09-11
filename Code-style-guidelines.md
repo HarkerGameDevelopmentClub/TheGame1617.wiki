@@ -24,16 +24,16 @@ Code Hierarchy should thus be broken into multiple files: multiple classes, enum
 
 Seek to make your code readable.  
 
-    Brackets should be in the default Eclipse camel style (top on the same line as the declaration line, and last one on the empty line after the last line of code within the code block.)
+Brackets should be in the default Eclipse camel style (top on the same line as the declaration line, and last one on the empty line after the last line of code within the code block.)
 
-    Packages, Variables & functions (methods) should be written in lower camel case (lowerCamelCase), whereas classes should be written in upper camel case (UpperCamelCase).  If you come from a scripting language and are used to lead variable names with a sigil such as "$", and you find it makes your code clearer, you may, but public methods must not have this.  In example, if you have variable "$xPosition" it's getter must be "getXPosition()" and not "get$xPosition()".
+Packages, Variables & functions (methods) should be written in lower camel case (lowerCamelCase), whereas classes should be written in upper camel case (UpperCamelCase).  If you come from a scripting language and are used to lead variable names with a sigil such as "$", and you find it makes your code clearer, you may, but public methods must not have this.  In example, if you have variable "$xPosition" it's getter must be "getXPosition()" and not "get$xPosition()".
 
-    Constants (finals) must be in full upper case (every single character).  If the name has multiple words, you must connect it with "_" so the width of the screen might be "SCREEN_WIDTH" instead of "SCREENWIDTH" which is confusing.  I recommend that function names mentioning such constants avoid also having the uppercase unless the situation calls for it.
+Constants (finals) must be in full upper case (every single character).  If the name has multiple words, you must connect it with "_" so the width of the screen might be "SCREEN_WIDTH" instead of "SCREENWIDTH" which is confusing.  I recommend that function names mentioning such constants avoid also having the uppercase unless the situation calls for it.
 
-    Temporary variables, and private variables, those which will only be seen by other fields within the current visibility, should be lead by "_" so a variable that will help iterate, one which will be trashed at the end of its function, should be named "_iterator" instead of "iterator" for readability.
+Temporary variables, and private variables, those which will only be seen by other fields within the current visibility, should be lead by "_" so a variable that will help iterate, one which will be trashed at the end of its function, should be named "_iterator" instead of "iterator" for readability.
 
-    You should seek to make lines a reasonable length, so no one has to scroll.  Indent the next line if you are manipulating a very long string of method calls or characters.  Alternatively declare _temp variables to shorten lines and increase readability.  Same goes for comments (don't force people to scroll).
+You should seek to make lines a reasonable length, so no one has to scroll.  Indent the next line if you are manipulating a very long string of method calls or characters.  Alternatively declare _temp variables to shorten lines and increase readability.  Same goes for comments (don't force people to scroll).
 
-    To separate code, you can use a comment wall such as "///////////////////////////////////////////////////////" if you so fancy.
+To separate code, you can use a comment wall such as "///////////////////////////////////////////////////////" if you so fancy.
 
-    You should never write things on only one line, except for getters and setters which are self explanatory.  Those can be on one line to shorten the file if you so wish.
+You should never write things on only one line, except for getters and setters which are self explanatory.  Those can be on one line to shorten the file if you so wish.
